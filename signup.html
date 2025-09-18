@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - ALMUNTAQIM EMPOWERMENT</title>
+  <link rel="stylesheet" href="signup.css">
+ 
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Montserrat:wght@600;700&family=Dancing+Script:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  
+</head>
+
+<body>
+  <div class="site-wrap">
+
+    <!-- Empowerment Header -->
+    <header class="site-header" role="banner">
+      <h1>ALMUNTAQIM EMPOWERMENT</h1>
+    </header>
+
+    <!-- Logo + Navbar -->
+    <header class="site-header" role="banner">
+      <div class="brand">
+        <img src="Logo.jpg" alt="Almuntaqim Empowerment logo">
+        <h1>Almuntaqim Empowerment</h1>
+      </div>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav">Menu</button>
+        <ul class="nav-list" role="menubar">
+          <li role="none"><a role="menuitem" style="font-family:'Dancing Script',cursive;" href="Home.html">Home</a></li>
+          <li role="none"><a role="menuitem" style="font-family:'Dancing Script',cursive;" href="AboutUs.html">About</a></li>
+          <li role="none"><a role="menuitem" style="font-family:'Dancing Script',cursive;" href="Nat.coverage.html">Nat.Coverage</a></li>
+          <li role="none"><a role="menuitem" style="font-family:'Dancing Script',cursive;" href="Emp.Initiatives.html">Emp.Initiatives</a></li>
+          <li role="none"><a role="menuitem" style="font-family:'Dancing Script',cursive;" href="Events.html">Events</a></li>
+          <li role="none"><a role="menuitem" style="font-family:'Dancing Script',cursive;" href="OurPartners.html">Partners</a></li>
+          <li role="none"><a role="menuitem" style="font-family:'Dancing Script',cursive;" href="News.html">News</a></li>
+          <li role="none"><a role="menuitem" style="font-family:'Dancing Script',cursive;" href="ContactUs.html">Contact</a></li>
+          <li role="none"><a role="menuitem" style="font-family:'Dancing Script',cursive;" href="signup.html" class="active">Sign Up</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="signup-container">
+      <div class="signup-header">
+        <h2>Join Our Community</h2>
+        <p>Become part of the Almuntaqim Empowerment family and unlock opportunities for growth, development, and community impact.</p>
+      </div>
+
+      <div class="benefits">
+        <h3>Why Join Us?</h3>
+        <ul>
+          <li>Access to exclusive training programs and workshops</li>
+          <li>Networking opportunities with like-minded individuals</li>
+          <li>SME support and business development resources</li>
+          <li>Youth mentorship and empowerment initiatives</li>
+          <li>Community development project participation</li>
+          <li>Regular updates on events and opportunities</li>
+        </ul>
+      </div>
+
+      <form class="signup-form" id="signupForm">
+        <h3 style="font-family: 'Dancing Script', cursive; color: #2c3e50; margin-bottom: 1.5rem;">Personal Information</h3>
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">First Name *</label>
+            <input type="text" id="firstName" name="firstName" required>
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last Name *</label>
+            <input type="text" id="lastName" name="lastName" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="age">Age</label>
+            <input type="number" id="age" name="age" min="16" max="100">
+          </div>
+          <div class="form-group">
+            <label for="gender">Gender</label>
+            <select id="gender" name="gender">
+              <option value="">Select Gender</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+              <option value="other">Other</option>
+              <option value="prefer-not-to-say">Prefer not to say</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Address</label>
+          <textarea id="address" name="address" rows="3" placeholder="Enter your full address"></textarea>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="state">State</label>
+            <input type="text" id="state" name="state" placeholder="e.g., Lagos, Abuja, Kano">
+          </div>
+          <div class="form-group">
+            <label for="occupation">Occupation</label>
+            <input type="text" id="occupation" name="occupation" placeholder="Your current occupation">
+          </div>
+        </div>
+
+        <h3 style="font-family: 'Dancing Script', cursive; color: #2c3e50; margin: 2rem 0 1.5rem;">Areas of Interest</h3>
+        
+        <div class="form-group">
+          <label for="interests">What programs are you most interested in? *</label>
+          <select id="interests" name="interests" required>
+            <option value="">Select your primary interest</option>
+            <option value="youth-empowerment">Youth Empowerment</option>
+            <option value="sme-support">SME Support & Development</option>
+            <option value="community-development">Community Development</option>
+            <option value="skills-training">Skills Training & Workshops</option>
+            <option value="mentorship">Mentorship Programs</option>
+            <option value="networking">Networking & Events</option>
+            <option value="all">All Programs</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="experience">Do you have any relevant experience or skills you'd like to share?</label>
+          <textarea id="experience" name="experience" rows="4" placeholder="Tell us about your background, skills, or how you'd like to contribute to the community..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="howHeard">How did you hear about us?</label>
+          <select id="howHeard" name="howHeard">
+            <option value="">Select option</option>
+            <option value="social-media">Social Media</option>
+            <option value="friend-referral">Friend/Family Referral</option>
+            <option value="website">Website</option>
+            <option value="event">Community Event</option>
+            <option value="partner-organization">Partner Organization</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="newsletter" name="newsletter" value="yes" checked>
+          <label for="newsletter">Yes, I would like to receive newsletters and updates about events and opportunities</label>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="volunteer" name="volunteer" value="yes">
+          <label for="volunteer">I'm interested in volunteering for community projects and initiatives</label>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="terms" name="terms" required>
+          <label for="terms">I agree to the terms and conditions and privacy policy *</label>
+        </div>
+
+        <button type="submit" class="submit-btn">Join Almuntaqim Empowerment</button>
+      </form>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-grid">
+        <div>
+          <strong>Almuntaqim Empowerment</strong>
+          <p>Dedicated to building strong communities through empowerment, education and opportunity creation.</p>
+        </div>
+
+        <div>
+          <strong>Quick Links</strong>
+          <ul>
+            <li><a href="AboutUs.html">About Us</a></li>
+            <li><a href="Nat.coverage.html">National Coverage</a></li>
+            <li><a href="Emp.Initiatives.html">Empowerment Initiatives</a></li>
+            <li><a href="Events.html">Events</a></li>
+            <li><a href="News.html">News</a></li>
+            <li><a href="Our Partners.html">Our Partners</a></li>
+            <li><a href="ContactUs.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <strong>Contact Information</strong>
+          <address>
+            <p><strong>Email:</strong><br>
+              <a href="mailto:almuntaqimgroup.uk@yahoo.com">almuntaqimgroup.uk@yahoo.com</a><br>
+              <a href="mailto:almuntaqimgroup.uk75@gmail.com">almuntaqimgroup.uk75@gmail.com</a>
+            </p>
+            <p><strong>Phone:</strong><br>
+              <a href="tel:+2348133007036">+234 8133007036</a><br>
+              <a href="tel:+2348103038708">+234 8103038708</a>
+            </p>
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; <span id="year"></span> Almuntaqim Empowerment. All rights reserved. | Empowering Communities Through Growth
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Mobile nav toggle
+    const navToggle = document.getElementById('navToggle');
+    const mobileNav = document.querySelector('.nav-list');
+    const yearSpan = document.getElementById('year');
+
+    yearSpan.textContent = new Date().getFullYear();
+
+    navToggle.addEventListener('click', () => {
+      const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!expanded));
+      mobileNav.classList.toggle('show');
+      mobileNav.setAttribute('aria-hidden', String(expanded));
+    });
+
+    // Form handling
+    document.getElementById('signupForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      // Get form data
+      const formData = new FormData(this);
+      const data = Object.fromEntries(formData);
+      
+      // Simple validation
+      if (!data.firstName || !data.lastName || !data.email || !data.phone || !data.interests) {
+        alert('Please fill in all required fields.');
+        return;
+      }
+      
+      if (!data.terms) {
+        alert('Please agree to the terms and conditions.');
+        return;
+      }
+      
+      // Here you would typically send the data to your server
+      console.log('Form data:', data);
+      
+      // Success message
+      alert('Thank you for joining Almuntaqim Empowerment! We will contact you soon with more information.');
+      
+      // Reset form
+      this.reset();
+    });
+  </script>
+</body>
+</html>
